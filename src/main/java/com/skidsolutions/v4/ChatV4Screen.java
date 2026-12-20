@@ -3,6 +3,7 @@ package com.skidsolutions.v4;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.text.Text;
+import net.minecraft.client.gui.Click;
 
 public final class ChatV4Screen extends Screen {
     public ChatV4Screen() {
@@ -34,7 +35,10 @@ public final class ChatV4Screen extends Screen {
     }
 
     @Override
-    public boolean mouseClicked(double mouseX, double mouseY, int button) {
+    public boolean mouseClicked(Click click, boolean doubled) {
+        double mouseX = click.x();
+        double mouseY = click.y();
+        int button = click.button();
         if (button == 0) {
             int x = 26;
             int y = 54;
@@ -54,11 +58,6 @@ public final class ChatV4Screen extends Screen {
                 y += 6;
             }
         }
-        return super.mouseClicked(mouseX, mouseY, button);
-    }
-
-    @Override
-    public boolean shouldPause() {
-        return false;
+        return super.mouseClicked(click, doubled);
     }
 }
