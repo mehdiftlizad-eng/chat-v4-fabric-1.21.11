@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "chatv4",
+  "version": "${version}",
+  "name": "Chat V4",
+  "description": "Port of Chat V4 module client to Minecraft 1.21.11 Fabric",
+  "authors": ["Skid Solutions", "Ported source"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.skidsolutions.v4.ChatV4Fabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "suggests": {
+    "fabric-api": "*"
+  }
+}
