@@ -1,13 +1,13 @@
 package com.skidsolutions.v4;
 
 import net.minecraft.client.gui.DrawContext;
+import net.minecraft.client.gui.Click;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.text.Text;
-import net.minecraft.client.gui.Click;
 
 public final class ChatV4Screen extends Screen {
     public ChatV4Screen() {
-        super(Text.literal("Chat V4 - Minecraft 1.21.11"));
+        super(Text.literal("Chat V4 - Minecraft 1.21.11 Fabric"));
     }
 
     @Override
@@ -39,6 +39,7 @@ public final class ChatV4Screen extends Screen {
         double mouseX = click.x();
         double mouseY = click.y();
         int button = click.button();
+
         if (button == 0) {
             int x = 26;
             int y = 54;
@@ -58,6 +59,7 @@ public final class ChatV4Screen extends Screen {
                 y += 6;
             }
         }
+
         return super.mouseClicked(click, doubled);
     }
 }

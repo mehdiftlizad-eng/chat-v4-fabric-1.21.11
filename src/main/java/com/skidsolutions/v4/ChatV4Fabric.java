@@ -9,5 +9,7 @@ public final class ChatV4Fabric implements ClientModInitializer {
     public void onInitializeClient() {
         ModuleRegistry.initialize();
         ConfigManager.load();
+        new ModuleRuntime();
+        new VisualRuntime();
     }
 }
